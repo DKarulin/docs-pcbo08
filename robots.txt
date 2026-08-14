@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insights-4ghd62.nuansa138win.site/sitemap.xml
